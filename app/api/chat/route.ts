@@ -1,7 +1,7 @@
 import Groq from "groq-sdk";
 
 const groq = new Groq({
-  apiKey: process.env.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
+  apiKey: process.env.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,
 });
 
 export async function POST(req: Request) {
